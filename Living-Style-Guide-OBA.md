@@ -11,8 +11,7 @@ Team verdeling:
 * Mohammed - Navigation & Interaction
 * David - Navigation & Interaction
 
-* Judith
-* Yulan
+
 
 Deze deeltaak hoort bij het gedragscriterium:
 
