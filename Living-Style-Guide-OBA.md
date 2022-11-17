@@ -3,15 +3,15 @@ Deze deeltaak hoort bij het gedragscriterium:
 # 👥Samenwerken: Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback.
 
 Team verdeling: 
-Robin - 
-Youssra- Layout & Imagery 
-Elina- Kleur & Typografie
-Amber- Kleur & Typografie
-Maika- Kleur & Typografie
-Fatima - Icons & Buttons
-Arexan - Icons & Buttons
-Mohammed - Navigation & Interaction
-David - Navigation & Interaction
+* Robin - 
+* Youssra- Layout & Imagery 
+* Elina- Kleur & Typografie
+* Amber- Kleur & Typografie
+* Maika- Kleur & Typografie
+* Fatima - Icons & Buttons
+* Arexan - Icons & Buttons
+* Mohammed - Navigation & Interaction
+* David - Navigation & Interaction
 
 Judith
 Yulan
