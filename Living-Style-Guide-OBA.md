@@ -13,8 +13,8 @@ Team verdeling:
 * Mohammed - Navigation & Interaction
 * David - Navigation & Interaction
 
-Judith
-Yulan
+* Judith
+* Yulan
 
 
 ## ✏️ Iframe:
