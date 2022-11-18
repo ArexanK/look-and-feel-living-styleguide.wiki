@@ -10,7 +10,7 @@ Team verdeling:
 * Arexan - Icons & Buttons
 * Mohammed - Navigation & Interaction
 * David - Navigation & Interaction
-
+* Judith - Oba logo page 
 
 
 Deze deeltaak hoort bij het gedragscriterium:
