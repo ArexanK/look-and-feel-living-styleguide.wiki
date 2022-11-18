@@ -3,11 +3,11 @@
 Team verdeling: 
 * Robin - Iframe
 * Youssra- Layout & Imagery 
-* Elina- Kleur & Typografie
-* Amber- Kleur & Typografie
-* Maika- Kleur & Typografie
-* Fatima - Icons & Buttons
-* Arexan - Icons & Buttons
+* Elina- Kleur
+* Amber- Typografie
+* Maika- Typografie
+* Fatima - Icons
+* Arexan - Buttons
 * Mohammed - Navigation & Interaction
 * David - Navigation & Interaction
 * Judith - Oba logo page 
