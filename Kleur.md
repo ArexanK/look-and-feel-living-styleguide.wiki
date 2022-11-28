@@ -1,1 +1,1 @@
-  lalala
+Met de styleguide van kleur ben ik begonnen met het analyseren van alle kleuren die op de originele OBA website voorkomen. Ik heb gekeken naar de context waar ze in gebruikt worden en dat beschreven zodat andere mensen de kleuren op de juiste manier kunnen toepassen. Verder heb ik wat voorbeelden en de codes aan de stlyeguide toegevoegd.
