@@ -3,7 +3,8 @@
 Team verdeling: 
 * Robin - Iframe
 * Youssra- Layout & Imagery 
-* Elina- Kleur
+
+* [Elina- Kleur](https://github.com/ArexanK/look-and-feel-living-styleguide/wiki/Kleur)
 * Amber- Typografie
 * Maika- Typografie
 * Fatima - Icons
