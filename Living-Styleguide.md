@@ -21,7 +21,10 @@ De samenwerking ging goed en de communicatie was duidelijk. Wij zijn begonnen me
 Vervolgens hebben we de componenten onderling verdeeld in subgroepjes voor de living style guide opdracht. Alle pagina's hebben uiteindelijk verzameld in de Iframe. 
 
 
+**Feedback: **
 
+Feedback op onze living style guide hebben we ontvangen via issues op Github.
+Iedereen binnen het team heeft zijn issues opgepakt.
 
 
 
