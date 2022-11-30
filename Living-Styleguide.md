@@ -23,7 +23,6 @@ Vervolgens hebben we de componenten onderling verdeeld in subgroepjes voor de li
 
 
 
-Feedback: 
 
 
 
