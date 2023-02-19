@@ -24,7 +24,7 @@ Vervolgens hebben we de componenten onderling verdeeld in subgroepjes voor de li
 **Feedback: **
 
 Feedback op onze living style guide hebben we ontvangen via issues op Github.
-Iedereen binnen het team heeft zijn issues opgepakt.
+Iedereen binnen het team heeft zijn issues verwerkt.
 
 
 
